@@ -1,0 +1,10 @@
+# @package __global__
+# Конфигурация для локального запуска (Windows)
+
+cluster: local
+
+launcher:
+  - python
+
+dataset_mappers: []
+slurm_exclude: null

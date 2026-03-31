@@ -1,0 +1,16 @@
+# @package __global__
+
+datasource:
+  max_sample_rate: 32000
+  max_channels: 1
+  train: dataset/musiccaps/train.jsonl.gz
+  valid: dataset/musiccaps/valid.jsonl.gz
+
+text_conditioning: true
+merge_text_p: 1.0
+drop_desc_p: 0.1
+
+dora:
+  dir: outputs/musiccaps/${oc.env:USER,unknown}
+  db: sqlite:///${dora.dir}/sig.db
+  exclude: ["logs", "checkpoints", "xp"]

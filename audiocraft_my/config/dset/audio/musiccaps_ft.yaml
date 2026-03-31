@@ -1,0 +1,8 @@
+# @package __global__
+datasource:
+  max_sample_rate: 32000
+  max_channels: 1
+  train: egs/musiccaps/train.jsonl.gz
+  valid: egs/musiccaps/valid.jsonl.gz
+  evaluate: egs/musiccaps/valid.jsonl.gz
+  generate: egs/musiccaps/valid.jsonl.gz

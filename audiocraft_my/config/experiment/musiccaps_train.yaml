@@ -1,0 +1,25 @@
+# @package _global_
+defaults:
+  - /lm: musicgen_lm
+  - /conditioner: text2music
+  - _self_
+
+dset: audio/musiccaps_train
+
+dataset:
+  batch_size: 4
+  num_workers: 4
+  segment_duration: 10
+  return_info: true
+
+optimizer:
+  lr: 0.0001
+  betas: [0.9, 0.999]
+  weight_decay: 0.01
+
+# ПАРАМЕТРЫ ОБУЧЕНИЯ
+training_epochs: 5
+label: musiccaps_finetune
+
+device: cuda  # или cuda, если есть GPU
+fp16: true  # false для CPU

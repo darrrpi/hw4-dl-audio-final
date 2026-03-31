@@ -1,0 +1,5 @@
+# @package _global_
+dora:
+  dir: outputs/${hydra:runtime.choices.experiment}/${oc.env:USER,unknown}/${oc.env:DORA_DIR_SUFFIX,}
+  db: sqlite:///${dora.dir}/sig.db
+  exclude: ["logs", "checkpoints", "xp"]
